@@ -6,3 +6,8 @@ logging:
   level:
     org.flywaydb: INFO
     org.hibernate.SQL: DEBUG
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiration-ms: 900000

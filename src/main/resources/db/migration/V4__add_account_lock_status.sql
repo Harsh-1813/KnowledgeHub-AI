@@ -1,0 +1,2 @@
+ALTER TABLE app_users
+ADD COLUMN account_non_locked BOOLEAN NOT NULL DEFAULT TRUE;
